@@ -112,7 +112,7 @@ public readonly struct SphericalPoint
 
 public static class DistanceCalculator
 {
-    // Евклідова відстань 2D
+// Евклідова відстань 2D
     public static double Cartesian2D(
         CartesianPoint2D p1,
         CartesianPoint2D p2)
@@ -138,7 +138,7 @@ public static class DistanceCalculator
         return Math.Sqrt(Math.Max(0, d2));
     }
 
-    // Евклідова відстань 3D
+// Евклідова відстань 3D
     public static double Cartesian3D(
         CartesianPoint3D p1,
         CartesianPoint3D p2)
@@ -150,7 +150,7 @@ public static class DistanceCalculator
         return Math.Sqrt(dx * dx + dy * dy + dz * dz);
     }
 
-    // Пряма відстань (хорда) у сферичних координатах
+// Пряма відстань (хорда) у сферичних координатах
     public static double SphericalChord(
         SphericalPoint p1,
         SphericalPoint p2)
@@ -171,7 +171,7 @@ public static class DistanceCalculator
         return Math.Sqrt(Math.Max(0, d2));
     }
 
-    // Дугова відстань по поверхні сфери
+// Дугова відстань по поверхні сфери
     public static double SphericalArc(
         SphericalPoint p1,
         SphericalPoint p2)
@@ -218,7 +218,7 @@ public static class Benchmark
 
         Array.Sort(times);
 
-        // Медіана п'яти вимірювань
+// Медіана п'яти вимірювань
         return times[Repetitions / 2];
     }
 }
@@ -315,9 +315,7 @@ class Program
             );
         }
 
-        // ======================================
         // 5.2. БЕНЧМАРК 2D
-        // ======================================
 
         Console.WriteLine("=== БЕНЧМАРК 2D ===");
 
@@ -355,9 +353,7 @@ class Program
 
         Console.WriteLine();
 
-        // ======================================
         // 5.3. ПІДГОТОВКА ДАНИХ 3D
-        // ======================================
 
         var sphericalPairs =
             new (SphericalPoint, SphericalPoint)[N];
@@ -390,9 +386,7 @@ class Program
             );
         }
 
-        // ======================================
         // 5.4. БЕНЧМАРК 3D
-        // ======================================
 
         Console.WriteLine("=== БЕНЧМАРК 3D ===");
 
